@@ -4,7 +4,7 @@
   "name": "Standard Notes",
   "description": "Write and sync encrypted notes.",
   "version": "3.202.0",
-  "image": "ghcr.io/containerpak/standard-notes@sha256:254601a09d544cd08ffda9abf537a83d45e5e1f39009b153012d9b181bf5697d",
+  "image": "ghcr.io/containerpak/standard-notes@sha256:0bcb52e21cdab077f08e5283a2f5116862e90bcf7d1a2de2f3687098d688333d",
   "binaries": [
     "/usr/bin/standard-notes"
   ],
